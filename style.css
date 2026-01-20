@@ -1,0 +1,46 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Conteneur principal */
+body {
+    padding: 20px;
+}
+
+/* Titres */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+}
+
+/* Paragraphes */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Liste des passions */
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Section contact */
+p:last-child {
+    font-weight: bold;
+}
